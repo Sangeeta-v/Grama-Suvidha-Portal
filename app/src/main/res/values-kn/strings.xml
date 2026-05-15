@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮ-ಸುವಿಧಾ ಪೋರ್ಟಲ್</string>
+    <string name="ongoing">ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
+    <string name="completed">ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="delayed">ವಿಳಂಬವಾಗಿದೆ</string>
+    <string name="budget">ಬಜೆಟ್</string>
+    <string name="panchayat">ಪಂಚಾಯತ್</string>
+    <string name="contractor">ಗುತ್ತಿಗೆದಾರ</string>
+    <string name="start_date">ಪ್ರಾರಂಭ ದಿನಾಂಕ</string>
+    <string name="expected_completion">ನಿರೀಕ್ಷಿತ ಪೂರ್ಣಗೊಳ್ಳುವಿಕೆ</string>
+    <string name="progress">ಪ್ರಗತಿ</string>
+    <string name="report_issue">ಸಮಸ್ಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="rate_project">ಯೋಜನೆಯನ್ನು ರೇಟ್ ಮಾಡಿ</string>
+    <string name="share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="before">ಮೊದಲು</string>
+    <string name="after">ನಂತರ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="search_hint">ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="issue_reported_success">ಸಮಸ್ಯೆ ಯಶಸ್ವಿಯಾಗಿ ವರದಿಯಾಗಿದೆ!</string>
+    <string name="rating_saved">ರೇಟಿಂಗ್ ಉಳಿಸಲಾಗಿದೆ!</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="submit">ಸಲ್ಲಿಸಿ</string>
+    <string name="describe_issue">ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ...</string>
+</resources>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Main Road Repair - Hosur Street",
+    "status": "Ongoing",
+    "progress": 65,
+    "budget": 450000,
+    "currency": "INR",
+    "start_date": "2026-01-15",
+    "expected_completion": "2026-06-30",
+    "description": "Resurfacing of 2 km road damaged during monsoon.",
+    "before_photo_url": "assets/images/road_before.jpg",
+    "after_photo_url": "assets/images/road_after.jpg",
+    "contractor": "Shri Constructions Pvt Ltd",
+    "panchayat": "Hebbal Panchayat"
+  },
+  {
+    "id": 2,
+    "name": "Borewell Installation - Ward 3",
+    "status": "Completed",
+    "progress": 100,
+    "budget": 120000,
+    "currency": "INR",
+    "start_date": "2025-11-01",
+    "expected_completion": "2026-02-28",
+    "description": "New borewell providing clean drinking water to 300 households.",
+    "before_photo_url": "assets/images/bore_before.jpg",
+    "after_photo_url": "assets/images/bore_after.jpg",
+    "contractor": "Jal Seva Engineers",
+    "panchayat": "Hebbal Panchayat"
+  }
+]

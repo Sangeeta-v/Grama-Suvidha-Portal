@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Grama-Suvidha Portal</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="completed">Completed</string>
+    <string name="delayed">Delayed</string>
+    <string name="budget">Budget</string>
+    <string name="panchayat">Panchayat</string>
+    <string name="contractor">Contractor</string>
+    <string name="start_date">Start Date</string>
+    <string name="expected_completion">Expected Completion</string>
+    <string name="progress">Progress</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="rate_project">Rate Project</string>
+    <string name="share">Share</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+    <string name="language">Language</string>
+    <string name="search_hint">Search projects...</string>
+    <string name="issue_reported_success">Issue reported successfully!</string>
+    <string name="rating_saved">Rating saved!</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="describe_issue">Describe the issue...</string>
+</resources>
